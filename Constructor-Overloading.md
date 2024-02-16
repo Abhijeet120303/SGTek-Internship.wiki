@@ -1,7 +1,8 @@
 # Constructor Overloading
 
-Constructor overloading is a concept in object-oriented programming that allows a class to have multiple constructors with different parameter lists. Each constructor provides a different way to initialize an object of the class, offering flexibility and convenience to developers.
-
+- Constructor overloading is a concept in object-oriented programming that allows a class to have multiple constructors with different parameter lists. 
+- If a class contain multiple Constructor where each type of constructor have different parameter list is called constructor overloading.
+***
 ## Why Constructor Overloading?
 
 - **Initialization Flexibility:** Different scenarios may require different initializations. Constructor overloading allows developers to choose the most appropriate way to initialize an object based on specific needs.
@@ -16,7 +17,6 @@ Constructor overloading is a concept in object-oriented programming that allows 
 
 ## Example
 
-Consider a simple `Rectangle` class in a hypothetical programming language:
 
 ```java
 
