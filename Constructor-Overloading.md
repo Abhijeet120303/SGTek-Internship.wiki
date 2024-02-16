@@ -19,27 +19,38 @@ Constructor overloading is a concept in object-oriented programming that allows 
 Consider a simple `Rectangle` class in a hypothetical programming language:
 
 ```java
-public class Rectangle {
-    private int length;
-    private int width;
 
-    // Constructor with no parameters (default values)
-    public Rectangle() {
-        this.length = 1;
-        this.width = 1;
-    }
+public class Customer {
 
-    // Constructor with one parameter (square)
-    public Rectangle(int side) {
-        this.length = side;
-        this.width = side;
-    }
+	private int salary;
 
-    // Constructor with two parameters (custom dimensions)
-    public Rectangle(int length, int width) {
-        this.length = length;
-        this.width = width;
-    }
+	private String name;
 
-    // Other methods and fields...
+	public Customer() {
+		this.name = "Abhijeet";
+		this.salary = 100000;
+
+	}
+
+	public Customer(int salary, String name) {
+		this.name = name;
+		this.salary = salary;
+	}
+
+	public void display() {
+		System.out.println(salary + " " + name);
+	}
+
+	public static void main(String[] args) {
+
+		Customer c1 = new Customer();
+
+		Customer c2 = new Customer(50000, "Gaurav");
+
+		c1.display();
+		
+		c2.display();
+
+	}
+
 }
