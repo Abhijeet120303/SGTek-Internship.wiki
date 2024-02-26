@@ -1,10 +1,10 @@
-#API Gateway
+# API Gateway
 An API Gateway is a crucial component in modern software architecture that acts as an entry point for different microservices or applications. It facilitates the management, deployment, and optimization of APIs (Application Programming Interfaces) by acting as a single point of entry for clients while routing requests to the appropriate backend services.
 ***
 # Overview
 API Gateways play a vital role in enhancing the efficiency, security, and scalability of microservices-based architectures. They offer a centralized platform for managing various aspects of API operations, including authentication, authorization, rate limiting, monitoring, and version control.
 ***
-#Key Features
+# Key Features
 1. Request Routing and Composition:
 API Gateways efficiently route incoming API requests to the relevant microservices. They also support request composition, allowing clients to interact with multiple services through a single API call.
 
